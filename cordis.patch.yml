@@ -1,0 +1,4 @@
+# 构图法则参考（dsh-composition）bundle patch：作为 profile 的一层 patch，插入本插件的加载行。
+- insert:
+    - id: composition
+      name: 'dsh-composition'
